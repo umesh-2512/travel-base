@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #1b2b4a;
+  background-color: #f5f7fb;
+  font-family: 'Space Grotesk', Inter, system-ui, sans-serif;
+}
+
+body {
+  @apply bg-foam text-navy min-h-screen antialiased;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-xl border border-white/70 shadow-glass;
+}
+
+.section-padding {
+  @apply px-6 py-16 md:px-12 lg:px-20;
+}
+
+.max-w-section {
+  @apply max-w-6xl mx-auto;
+}
+
+.bg-grid {
+  background-image: linear-gradient(rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
